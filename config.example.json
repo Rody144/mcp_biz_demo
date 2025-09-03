@@ -1,0 +1,6 @@
+{
+  "data_dir": "data",
+  "notify_sink": "log",
+  "notify_file": "notifications.log",
+  "http_port": 8088
+}

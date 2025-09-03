@@ -1,0 +1,4 @@
+[
+  {"id": "CUST-1001", "name": "Acme Ltd", "email": "ops@acme.example", "tier": "gold"},
+  {"id": "CUST-1002", "name": "Blue Ocean", "email": "it@blueocean.example", "tier": "silver"}
+]

@@ -1,0 +1,4 @@
+[
+  {"id": "PRJ-7001", "customer_id": "CUST-1001", "name": "Website Revamp", "stage": "in_progress", "pm": "Nora"},
+  {"id": "PRJ-7002", "customer_id": "CUST-1002", "name": "Data Migration", "stage": "planning", "pm": "Omar"}
+]
